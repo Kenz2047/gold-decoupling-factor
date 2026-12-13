@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        real_gold_price   R-squared:                       0.826
+Model:                            OLS   Adj. R-squared:                  0.824
+Method:                 Least Squares   F-statistic:                     450.0
+Date:                Sun, 12 Jul 2026   Prob (F-statistic):           8.49e-73
+Time:                        16:15:27   Log-Likelihood:                -1269.4
+No. Observations:                 193   AIC:                             2545.
+Df Residuals:                     190   BIC:                             2555.
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+==================================================================================
+                     coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------
+const           3232.0233    136.031     23.760      0.000    2963.699    3500.348
+real_yield_10y  -403.1076     13.493    -29.876      0.000    -429.722    -376.493
+dollar_index     -11.3833      1.287     -8.846      0.000     -13.922      -8.845
+==============================================================================
+Omnibus:                       12.247   Durbin-Watson:                   0.303
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               12.780
+Skew:                           0.615   Prob(JB):                      0.00168
+Kurtosis:                       3.275   Cond. No.                     1.11e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.11e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

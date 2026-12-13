@@ -1,0 +1,26 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      d_real_gold_price   R-squared:                       0.122
+Model:                            OLS   Adj. R-squared:                  0.112
+Method:                 Least Squares   F-statistic:                     13.10
+Date:                Sun, 12 Jul 2026   Prob (F-statistic):           4.69e-06
+Time:                        16:15:27   Log-Likelihood:                -1064.2
+No. Observations:                 192   AIC:                             2134.
+Df Residuals:                     189   BIC:                             2144.
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+====================================================================================
+                       coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------
+const                5.4571      4.517      1.208      0.229      -3.453      14.367
+d_real_yield_10y   -90.6463     22.105     -4.101      0.000    -134.251     -47.042
+d_dollar_index      -3.9179      2.721     -1.440      0.152      -9.285       1.449
+==============================================================================
+Omnibus:                        7.406   Durbin-Watson:                   1.922
+Prob(Omnibus):                  0.025   Jarque-Bera (JB):               11.225
+Skew:                           0.180   Prob(JB):                      0.00365
+Kurtosis:                       4.129   Cond. No.                         8.70
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

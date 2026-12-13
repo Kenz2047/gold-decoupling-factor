@@ -1,0 +1,10 @@
+gdf,period,n,corr_with_next_week_return
+gdf_ew,full,1077,-0.024990947495979077
+gdf_ew,pre-2022,845,-0.03996278725915914
+gdf_ew,post-2022,232,-0.005743952930650724
+gdf_pca_oos,full,0,
+gdf_pca_oos,pre-2022,0,
+gdf_pca_oos,post-2022,0,
+gdf_enet_oos,full,0,
+gdf_enet_oos,pre-2022,0,
+gdf_enet_oos,post-2022,0,

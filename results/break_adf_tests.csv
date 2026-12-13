@@ -1,0 +1,5 @@
+series,adf_stat,p_value,n,crit_5pct,conclusion
+log real gold price (levels),-0.49968405759557727,0.8920781358856398,328,-2.870392380216117,non-stationary (I(1))
+10Y real yield (levels),-1.9830460185090828,0.29405594506357613,326,-2.8704469462727795,non-stationary (I(1))
+log real gold price (1st diff),-19.01116252896809,0.0,327,-2.8704195794076743,stationary (I(0))
+10Y real yield (1st diff),-14.047880193309785,3.2164157584815914e-26,326,-2.8704469462727795,stationary (I(0))

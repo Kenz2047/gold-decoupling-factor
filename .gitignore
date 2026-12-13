@@ -1,0 +1,41 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and derived data files (re-downloadable/regenerable by the scripts, not versioned)
+data/raw/*
+data/clean/*.csv
+!data/raw/.gitkeep
+!data/raw/README_manual_signals.md
+!data/clean/.gitkeep
+
+# LSEG Data Library config (contains your personal App Key)
+lseg-data.config.json
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Source material and coursework binaries: large, not code, and some are
+# copyrighted papers that should not be redistributed via a repository.
+imperialdocs/
+presentation/
+Research_Papers/
+*.pptx
+*.pdf
+*.pages
+
+# Coursework administration forms and build noise: not part of the research
+*.docx
+report/tables/build.log
+
+# LaTeX source of the assessed submission: the README and KNOWLEDGE_BASE carry the
+# findings. Remove this line if you want the write-up source public too.
+*.tex

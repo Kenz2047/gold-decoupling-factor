@@ -1,0 +1,3 @@
+pair,eg_stat,p_value,verdict
+cum_decoupling ~ cb_gold_level,-0.5449799296826496,0.960970878783659,no cointegration
+cum_decoupling ~ cofer_usd_share,-2.244430068979072,0.40158413481646615,no cointegration

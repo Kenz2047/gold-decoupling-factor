@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+yfinance
+lseg-data
+wrds
+matplotlib
+openpyxl
+xlrd
+scikit-learn
+xgboost
+shap
+statsmodels
